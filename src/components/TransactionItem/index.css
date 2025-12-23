@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.transaction-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #d7dfe9;
+  padding: 10px 0;
+}
+
+.item-text {
+  width: 30%;
+  color: #334155;
+}
+
+.delete-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-img {
+  width: 20px;
+}
